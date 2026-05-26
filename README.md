@@ -1,7 +1,7 @@
 # Hi there, I'm Jordeval! 👋 | Full Stack Developer
 
 <p align="left">
-  <a href="www.linkedin.com/in/jordeval-ribeiro">
+  <a href="httpswww.linkedin.com/in/jordeval-ribeiro">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
 </p>
