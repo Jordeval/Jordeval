@@ -1,38 +1,34 @@
-# Hi there, I'm Jordeval! 👋 | Full Stack Developer
+# Olá! Sou Jordeval Filho 👋 | Full Stack Developer
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/jordeval-dev">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jordeval-dev)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jordeval.filho@hotmail.com)
 
 ---
 
-### 🇧🇷 Sobre Mim (PT-BR)
-Sou um Desenvolvedor Full Stack baseado no Brasil, com uma base sólida em lógica e sistemas complexos. Minha transição da mecânica automotiva e eletrônica para o desenvolvimento de software me deu uma visão analítica única para resolver problemas críticos. Atualmente, foco em construir aplicações escaláveis com React, Node.js e Python.
+### Sobre Mim (PT-BR)
+Desenvolvedor Full Stack focado em aplicações web e mobile escaláveis utilizando **React, React Native, Node.js, TypeScript, Python, SQL e MongoDB**, com atuação em **APIs RESTful, automação e segurança de aplicações (AppSec)**. Trago mais de 20 anos de experiência prática em diagnóstico técnico de sistemas complexos — raciocínio que aplico hoje na arquitetura de software, depuração de código e análise de vulnerabilidades.
 
-### 🇺🇸 About Me (EN-US)
-I am a Full Stack Developer based in Brazil, specializing in building robust web applications. With a professional background in automotive electronics and mechanical systems, I bring a high level of analytical thinking and troubleshooting skills to software engineering. I am currently focused on React, Node.js, and scaling digital solutions for global markets.
-
----
-
-### 🚀 Featured Project: Escudo Sensorial
-*   **What it is:** A specialized application for sensory relief and noise management.
-*   **Tech Stack:** React, Node.js, API Integration.
-*   **Goal:** Providing accessibility and comfort for people with sensory sensitivities.
+### About Me (EN-US)
+Full Stack Developer focused on building scalable web and mobile applications using **React, React Native, Node.js, TypeScript, Python, SQL, and MongoDB**, with hands-on experience in **RESTful APIs, automation, and application security (AppSec)**. Backed by 20+ years of practical experience diagnosing complex systems, I apply structured root-cause analysis to software architecture, debugging, and vulnerability assessment.
 
 ---
 
-### 🛠️ Tech Stack & Tools
-
-- **Frontend:** React, JavaScript (ES6+), HTML5, CSS3.
-- **Backend:** Node.js, Express, Python.
-- **Tools & Others:** Git/GitHub, API REST, Electronics & Automation.
+### 🚀 Projetos em Destaque / Featured Projects
+* **GuardAI (`dio-agent-guardai-vulnerability-analysis`):** Especialização de agente em cibersegurança defensiva (Santander | DIO) com a skill `vulnerability-analysis`, focada em tríade CID, avaliação de risco e remediação.
+* **Escudo Sensorial:** Aplicativo mobile (React Native / Expo) focado em acessibilidade e regulação sensorial para pessoas autistas.
+* **Clone Mercado Livre:** Plataforma de e-commerce full stack (React, Node.js, SQL) com foco em busca, checkout e performance.
+* **Clone Spotify:** Aplicação web de música em React integrada com APIs externas e playlists personalizadas.
 
 ---
 
-### 📫 Let's connect!
-- **Email:** jordeval.filho@hotmail.com
-- **Location:** Trindade, GO - Brazil (Available for Remote Work Worldwide 🌍)
+### 🛠️ Tecnologias e Ferramentas / Tech Stack
+* **Frontend & Mobile:** React, React Native, Expo, TypeScript, JavaScript (ES6+), HTML5, CSS3
+* **Backend & Database:** Node.js, Express, Python, SQL, MongoDB, APIs RESTful
+* **Security & DevOps:** AppSec, Vulnerability Analysis, Git, GitHub, Docker, Linux
 
+---
 
+### 📫 Vamos nos conectar! / Let's Connect
+* **LinkedIn:** [linkedin.com/in/jordeval-dev](https://www.linkedin.com/in/jordeval-dev)
+* **E-mail:** [jordeval.filho@hotmail.com](mailto:jordeval.filho@hotmail.com)
+* **Localização / Location:** Trindade, GO - Brazil (Available for remote work worldwide 🌎)
