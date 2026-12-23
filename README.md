@@ -31,4 +31,5 @@ Full Stack Developer focused on building scalable web and mobile applications us
 ### 📫 Vamos nos conectar! / Let's Connect
 * **LinkedIn:** [linkedin.com/in/jordeval-dev](https://www.linkedin.com/in/jordeval-dev)
 * **E-mail:** [jordeval.filho@hotmail.com](mailto:jordeval.filho@hotmail.com)
+* **E-mail:** [jordevalbalbinoribeirofilho@gmail.com](mailto:jordevalbalbinoribeirofilho@gmail.com)
 * **Localização / Location:** Trindade, GO - Brazil (Available for remote work worldwide 🌎)
